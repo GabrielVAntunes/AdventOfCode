@@ -6,11 +6,9 @@ def multiply(list):
 
     return value
 
-# testList = [57,57,55,57,76,78,57,45,43,78,43,76,43,78,57,45,57,76,43,43,76]
-
 mostCommonId = {}
 
-file = open('inputDay1A.txt', 'r')
+file = open('day1Input.txt', 'r')
 
 for line in file:
     id = int(line.strip())
@@ -30,5 +28,9 @@ password = multiply(highest3Ids)
 
 print(f">> The Resulting Password is: {password}") 
 
+# output:
+# >> The top 3 most frequent ID's:
+# [742, 361, 373]
+# >> The Resulting Password is: 99912526
 
-
+# Answer: 99912526
