@@ -28,7 +28,7 @@ password = multiply(highest3Ids)
 
 print(f">> The Resulting Password is: {password}") 
 
-# output:
+# Output:
 # >> The top 3 most frequent ID's:
 # [742, 361, 373]
 # >> The Resulting Password is: 99912526
